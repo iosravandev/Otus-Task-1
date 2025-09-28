@@ -1,0 +1,454 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		953009702E6CF0CF005F431E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9530096A2E6CF0CF005F431E /* Preview Assets.xcassets */; };
+		953009712E6CF0CF005F431E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9530096C2E6CF0CF005F431E /* Assets.xcassets */; };
+		953009732E6CF0CF005F431E /* OtusTask1App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9530096E2E6CF0CF005F431E /* OtusTask1App.swift */; };
+		953009C02E6DFDBF005F431E /* RootTabViewItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009BF2E6DFDB9005F431E /* RootTabViewItem.swift */; };
+		953009C72E6DFF6C005F431E /* Screen2View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009C62E6DFF66005F431E /* Screen2View.swift */; };
+		953009C92E6DFF76005F431E /* Screen1View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009C82E6DFF72005F431E /* Screen1View.swift */; };
+		953009CB2E6DFF7E005F431E /* Screen3View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009CA2E6DFF7A005F431E /* Screen3View.swift */; };
+		953009CD2E6DFF86005F431E /* Screen4View.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009CC2E6DFF81005F431E /* Screen4View.swift */; };
+		953009CF2E6DFF92005F431E /* Screen2ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009CE2E6DFF8B005F431E /* Screen2ViewModel.swift */; };
+		953009D12E6DFF9A005F431E /* Screen1ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009D02E6DFF96005F431E /* Screen1ViewModel.swift */; };
+		953009D32E6DFFA3005F431E /* Screen3ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009D22E6DFF9E005F431E /* Screen3ViewModel.swift */; };
+		953009D52E6DFFAC005F431E /* Screen4ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009D42E6DFFA6005F431E /* Screen4ViewModel.swift */; };
+		953009DB2E6E03E9005F431E /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953009DA2E6E03E6005F431E /* AppState.swift */; };
+		95300A1B2E6F86F6005F431E /* RootTabViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95300A1A2E6F86F0005F431E /* RootTabViewModel.swift */; };
+		95300A1D2E6F87D4005F431E /* RootTabViewAdvanced.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95300A1C2E6F87CC005F431E /* RootTabViewAdvanced.swift */; };
+		95300A1F2E70DA94005F431E /* CustomTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95300A1E2E70DA8A005F431E /* CustomTabView.swift */; };
+		9533D6EE2E773642007C73BB /* UIKitButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9533D6ED2E77363C007C73BB /* UIKitButton.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		953009592E6CF0C7005F431E /* OtusTask1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OtusTask1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9530096A2E6CF0CF005F431E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		9530096C2E6CF0CF005F431E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9530096E2E6CF0CF005F431E /* OtusTask1App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtusTask1App.swift; sourceTree = "<group>"; };
+		953009BF2E6DFDB9005F431E /* RootTabViewItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabViewItem.swift; sourceTree = "<group>"; };
+		953009C62E6DFF66005F431E /* Screen2View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen2View.swift; sourceTree = "<group>"; };
+		953009C82E6DFF72005F431E /* Screen1View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen1View.swift; sourceTree = "<group>"; };
+		953009CA2E6DFF7A005F431E /* Screen3View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen3View.swift; sourceTree = "<group>"; };
+		953009CC2E6DFF81005F431E /* Screen4View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen4View.swift; sourceTree = "<group>"; };
+		953009CE2E6DFF8B005F431E /* Screen2ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen2ViewModel.swift; sourceTree = "<group>"; };
+		953009D02E6DFF96005F431E /* Screen1ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen1ViewModel.swift; sourceTree = "<group>"; };
+		953009D22E6DFF9E005F431E /* Screen3ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen3ViewModel.swift; sourceTree = "<group>"; };
+		953009D42E6DFFA6005F431E /* Screen4ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screen4ViewModel.swift; sourceTree = "<group>"; };
+		953009DA2E6E03E6005F431E /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		95300A1A2E6F86F0005F431E /* RootTabViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabViewModel.swift; sourceTree = "<group>"; };
+		95300A1C2E6F87CC005F431E /* RootTabViewAdvanced.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabViewAdvanced.swift; sourceTree = "<group>"; };
+		95300A1E2E70DA8A005F431E /* CustomTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabView.swift; sourceTree = "<group>"; };
+		9533D6ED2E77363C007C73BB /* UIKitButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIKitButton.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		953009562E6CF0C7005F431E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		953009502E6CF0C7005F431E = {
+			isa = PBXGroup;
+			children = (
+				9530096F2E6CF0CF005F431E /* OtusTask1 */,
+				9530095A2E6CF0C7005F431E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9530095A2E6CF0C7005F431E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				953009592E6CF0C7005F431E /* OtusTask1.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9530096B2E6CF0CF005F431E /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				9530096A2E6CF0CF005F431E /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		9530096F2E6CF0CF005F431E /* OtusTask1 */ = {
+			isa = PBXGroup;
+			children = (
+				9530096B2E6CF0CF005F431E /* Preview Content */,
+				9530096E2E6CF0CF005F431E /* OtusTask1App.swift */,
+				953009DA2E6E03E6005F431E /* AppState.swift */,
+				9530096C2E6CF0CF005F431E /* Assets.xcassets */,
+				953009C12E6DFF37005F431E /* Screens */,
+				95300A182E6F863A005F431E /* RootTabViewAdvanced */,
+			);
+			path = OtusTask1;
+			sourceTree = "<group>";
+		};
+		953009C12E6DFF37005F431E /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				953009C52E6DFF56005F431E /* Screen1 */,
+				953009C22E6DFF41005F431E /* Screen2 */,
+				953009C42E6DFF51005F431E /* Screen3 */,
+				953009C32E6DFF4B005F431E /* Screen4 */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		953009C22E6DFF41005F431E /* Screen2 */ = {
+			isa = PBXGroup;
+			children = (
+				953009C62E6DFF66005F431E /* Screen2View.swift */,
+				953009CE2E6DFF8B005F431E /* Screen2ViewModel.swift */,
+			);
+			path = Screen2;
+			sourceTree = "<group>";
+		};
+		953009C32E6DFF4B005F431E /* Screen4 */ = {
+			isa = PBXGroup;
+			children = (
+				953009CC2E6DFF81005F431E /* Screen4View.swift */,
+				953009D42E6DFFA6005F431E /* Screen4ViewModel.swift */,
+				9533D6ED2E77363C007C73BB /* UIKitButton.swift */,
+			);
+			path = Screen4;
+			sourceTree = "<group>";
+		};
+		953009C42E6DFF51005F431E /* Screen3 */ = {
+			isa = PBXGroup;
+			children = (
+				953009CA2E6DFF7A005F431E /* Screen3View.swift */,
+				953009D22E6DFF9E005F431E /* Screen3ViewModel.swift */,
+			);
+			path = Screen3;
+			sourceTree = "<group>";
+		};
+		953009C52E6DFF56005F431E /* Screen1 */ = {
+			isa = PBXGroup;
+			children = (
+				953009C82E6DFF72005F431E /* Screen1View.swift */,
+				953009D02E6DFF96005F431E /* Screen1ViewModel.swift */,
+			);
+			path = Screen1;
+			sourceTree = "<group>";
+		};
+		95300A182E6F863A005F431E /* RootTabViewAdvanced */ = {
+			isa = PBXGroup;
+			children = (
+				95300A1E2E70DA8A005F431E /* CustomTabView.swift */,
+				95300A1C2E6F87CC005F431E /* RootTabViewAdvanced.swift */,
+				95300A1A2E6F86F0005F431E /* RootTabViewModel.swift */,
+				953009BF2E6DFDB9005F431E /* RootTabViewItem.swift */,
+			);
+			path = RootTabViewAdvanced;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		953009582E6CF0C7005F431E /* OtusTask1 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 953009672E6CF0C9005F431E /* Build configuration list for PBXNativeTarget "OtusTask1" */;
+			buildPhases = (
+				953009552E6CF0C7005F431E /* Sources */,
+				953009562E6CF0C7005F431E /* Frameworks */,
+				953009572E6CF0C7005F431E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OtusTask1;
+			packageProductDependencies = (
+			);
+			productName = OtusTask1;
+			productReference = 953009592E6CF0C7005F431E /* OtusTask1.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		953009512E6CF0C7005F431E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					953009582E6CF0C7005F431E = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 953009542E6CF0C7005F431E /* Build configuration list for PBXProject "OtusTask1" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 953009502E6CF0C7005F431E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9530095A2E6CF0C7005F431E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				953009582E6CF0C7005F431E /* OtusTask1 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		953009572E6CF0C7005F431E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				953009702E6CF0CF005F431E /* Preview Assets.xcassets in Resources */,
+				953009712E6CF0CF005F431E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		953009552E6CF0C7005F431E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				953009732E6CF0CF005F431E /* OtusTask1App.swift in Sources */,
+				953009D52E6DFFAC005F431E /* Screen4ViewModel.swift in Sources */,
+				953009D32E6DFFA3005F431E /* Screen3ViewModel.swift in Sources */,
+				953009DB2E6E03E9005F431E /* AppState.swift in Sources */,
+				95300A1D2E6F87D4005F431E /* RootTabViewAdvanced.swift in Sources */,
+				953009CF2E6DFF92005F431E /* Screen2ViewModel.swift in Sources */,
+				953009CB2E6DFF7E005F431E /* Screen3View.swift in Sources */,
+				953009C02E6DFDBF005F431E /* RootTabViewItem.swift in Sources */,
+				953009CD2E6DFF86005F431E /* Screen4View.swift in Sources */,
+				953009C92E6DFF76005F431E /* Screen1View.swift in Sources */,
+				95300A1B2E6F86F6005F431E /* RootTabViewModel.swift in Sources */,
+				95300A1F2E70DA94005F431E /* CustomTabView.swift in Sources */,
+				953009D12E6DFF9A005F431E /* Screen1ViewModel.swift in Sources */,
+				9533D6EE2E773642007C73BB /* UIKitButton.swift in Sources */,
+				953009C72E6DFF6C005F431E /* Screen2View.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		953009652E6CF0C9005F431E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		953009662E6CF0C9005F431E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		953009682E6CF0C9005F431E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"OtusTask1/Preview Content\"";
+				DEVELOPMENT_TEAM = 4G9PKH759L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.develop.OtusTask1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		953009692E6CF0C9005F431E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"OtusTask1/Preview Content\"";
+				DEVELOPMENT_TEAM = 4G9PKH759L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.develop.OtusTask1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		953009542E6CF0C7005F431E /* Build configuration list for PBXProject "OtusTask1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				953009652E6CF0C9005F431E /* Debug */,
+				953009662E6CF0C9005F431E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		953009672E6CF0C9005F431E /* Build configuration list for PBXNativeTarget "OtusTask1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				953009682E6CF0C9005F431E /* Debug */,
+				953009692E6CF0C9005F431E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 953009512E6CF0C7005F431E /* Project object */;
+}
